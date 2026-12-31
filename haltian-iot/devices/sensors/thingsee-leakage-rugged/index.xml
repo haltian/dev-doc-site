@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Thingsee LEAKAGE RUGGED on Haltian Developer Documentation</title><link>https://developer.haltian.io/haltian-iot/devices/sensors/thingsee-leakage-rugged/</link><description>Recent content in Thingsee LEAKAGE RUGGED on Haltian Developer Documentation</description><generator>Hugo</generator><language>en-us</language><atom:link href="https://developer.haltian.io/haltian-iot/devices/sensors/thingsee-leakage-rugged/index.xml" rel="self" type="application/rss+xml"/><item><title>Installation</title><link>https://developer.haltian.io/haltian-iot/devices/sensors/thingsee-leakage-rugged/installation/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://developer.haltian.io/haltian-iot/devices/sensors/thingsee-leakage-rugged/installation/</guid><description>&lt;div class="alert alert-info" role="alert">&lt;div class="h4 alert-heading" role="heading">Base and Detection Rope discontinued&lt;/div>
+&lt;p>The Base and Detection Rope accessories reached end of life at the end of 2025 and are no longer sold. Install the sensor directly on the floor as described below. If you already use the Base and Detection Rope, see &lt;a href="#existing-installations-with-base-and-detection-rope">Existing Installations with Base and Detection Rope&lt;/a>.&lt;/p>
+&lt;/div>
+&lt;h2 id="video-tutorial">Video Tutorial&lt;/h2>
+&lt;div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+ &lt;iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" loading="eager" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/oaRE3-LafUw?autoplay=0&amp;amp;controls=1&amp;amp;end=0&amp;amp;loop=0&amp;amp;mute=0&amp;amp;start=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border:0;" title="YouTube video">&lt;/iframe>
+ &lt;/div>
+
+&lt;h2 id="download-pdf">Download PDF&lt;/h2>
+&lt;p>&lt;a href="https://4233666.fs1.hubspotusercontent-na1.net/hubfs/4233666/User%20Guides/Thingsee_LEAKAGE_RUGGED_UG_v.24.10.pdf">Download&lt;/a>&lt;/p></description></item><item><title>Specifications</title><link>https://developer.haltian.io/haltian-iot/devices/sensors/thingsee-leakage-rugged/specifications/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://developer.haltian.io/haltian-iot/devices/sensors/thingsee-leakage-rugged/specifications/</guid><description>&lt;h2 id="product-information">Product Information&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>Property&lt;/th>
+ &lt;th>Value&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>Product name&lt;/td>
+ &lt;td>Thingsee LEAKAGE RUGGED&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Product description&lt;/td>
+ &lt;td>Leakage sensor&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Vendor&lt;/td>
+ &lt;td>Haltian Oy&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Product type&lt;/td>
+ &lt;td>Wirepas sensor&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Models (IMC prefix for TUID)&lt;/td>
+ &lt;td>TSLK01 (with ambient light sensor), TSLK02 (without ambient light sensor)&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h2 id="measurement-specifications">Measurement Specifications&lt;/h2>
+&lt;h3 id="leakage">Leakage&lt;/h3>
+&lt;p>Measures leakage and moisture on flat surfaces and pipes as electrical resistance. Water covering the two detection pins on the bottom of the sensor triggers detection.&lt;/p>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>Property&lt;/th>
+ &lt;th>Value&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>Measurement range&lt;/td>
+ &lt;td>10,000 – 50,000,000 Ω&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Dry floor&lt;/td>
+ &lt;td>50,000,000 Ω&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Tap water&lt;/td>
+ &lt;td>1,000,000 – 2,500,000 Ω&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Salt water&lt;/td>
+ &lt;td>250,000 – 330,000 Ω&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h3 id="temperature">Temperature&lt;/h3>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>Property&lt;/th>
+ &lt;th>Value&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>Measurement range&lt;/td>
+ &lt;td>-40 °C to +85 °C&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Recommended operating range&lt;/td>
+ &lt;td>-20 °C to +50 °C&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>Accuracy&lt;/td>
+ &lt;td>±0.3 °C&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;h3 id="accelerometer">Accelerometer&lt;/h3>
+&lt;p>Reports orientation, or vibration in machine usage monitoring mode, from 128 mG to 16 G.&lt;/p></description></item><item><title>Data Output</title><link>https://developer.haltian.io/haltian-iot/devices/sensors/thingsee-leakage-rugged/uplink-messages/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://developer.haltian.io/haltian-iot/devices/sensors/thingsee-leakage-rugged/uplink-messages/</guid><description>&lt;h2 id="overview">Overview&lt;/h2>
+&lt;p>Thingsee LEAKAGE RUGGED produces measurement data that you can access through the &lt;strong>Haltian IoT Platform&lt;/strong> — receive measurements in real time via the MQTT Stream API, or query them via the GraphQL API.&lt;/p>
+&lt;p>This page lists the measurement types the sensor produces, how they map from the Thingsee messages the sensor sends, and how to access the data. For default measurement and reporting intervals, see &lt;a href="../specifications/#default-measurement-and-reporting">Specifications&lt;/a>.&lt;/p>
+&lt;h2 id="haltian-iot-measurements">Haltian IoT Measurements&lt;/h2>
+&lt;table>
+ &lt;thead>
+ &lt;tr>
+ &lt;th>Measurement type&lt;/th>
+ &lt;th>GraphQL field(s)&lt;/th>
+ &lt;th>Unit&lt;/th>
+ &lt;th>Models&lt;/th>
+ &lt;th>Description&lt;/th>
+ &lt;/tr>
+ &lt;/thead>
+ &lt;tbody>
+ &lt;tr>
+ &lt;td>&lt;a href="#electricalresistance">&lt;code>electricalResistance&lt;/code>&lt;/a>&lt;/td>
+ &lt;td>&lt;code>electricalResistance&lt;/code>&lt;/td>
+ &lt;td>Ω&lt;/td>
+ &lt;td>TSLK01, TSLK02&lt;/td>
+ &lt;td>Leakage detection — electrical resistance&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>&lt;a href="#ambienttemperature">&lt;code>ambientTemperature&lt;/code>&lt;/a>&lt;/td>
+ &lt;td>&lt;code>ambientTemperature&lt;/code>&lt;/td>
+ &lt;td>°C&lt;/td>
+ &lt;td>TSLK01, TSLK02&lt;/td>
+ &lt;td>Temperature&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>&lt;a href="#ambientlight">&lt;code>ambientLight&lt;/code>&lt;/a>&lt;/td>
+ &lt;td>&lt;code>ambientLight&lt;/code>&lt;/td>
+ &lt;td>lux&lt;/td>
+ &lt;td>TSLK01&lt;/td>
+ &lt;td>Ambient light level (indicative)&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>&lt;a href="#deviceorientation">&lt;code>deviceOrientation&lt;/code>&lt;/a>&lt;/td>
+ &lt;td>&lt;code>accx&lt;/code>, &lt;code>accy&lt;/code>, &lt;code>accz&lt;/code>&lt;/td>
+ &lt;td>g&lt;/td>
+ &lt;td>TSLK01, TSLK02&lt;/td>
+ &lt;td>Device orientation from the accelerometer&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>&lt;a href="#magneticstate">&lt;code>magneticState&lt;/code>&lt;/a>&lt;/td>
+ &lt;td>&lt;code>isOpen&lt;/code>&lt;/td>
+ &lt;td>—&lt;/td>
+ &lt;td>TSLK01, TSLK02&lt;/td>
+ &lt;td>Magnetic switch open or closed&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>&lt;a href="#magneticstatechanges">&lt;code>magneticStateChanges&lt;/code>&lt;/a>&lt;/td>
+ &lt;td>&lt;code>magneticStateChanges&lt;/code>&lt;/td>
+ &lt;td>—&lt;/td>
+ &lt;td>TSLK01, TSLK02&lt;/td>
+ &lt;td>Number of magnetic switch state changes&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>&lt;a href="#vibration">&lt;code>vibration&lt;/code>&lt;/a>&lt;/td>
+ &lt;td>&lt;code>level&lt;/code>, &lt;code>total&lt;/code>&lt;/td>
+ &lt;td>—&lt;/td>
+ &lt;td>TSLK01, TSLK02&lt;/td>
+ &lt;td>Vibration in machine usage monitoring mode&lt;/td>
+ &lt;/tr>
+ &lt;tr>
+ &lt;td>&lt;a href="#batterypercentage">&lt;code>batteryPercentage&lt;/code>&lt;/a>&lt;/td>
+ &lt;td>&lt;code>batteryPercentage&lt;/code>&lt;/td>
+ &lt;td>%&lt;/td>
+ &lt;td>TSLK01, TSLK02&lt;/td>
+ &lt;td>Remaining battery level&lt;/td>
+ &lt;/tr>
+ &lt;/tbody>
+&lt;/table>
+&lt;p>Units follow the &lt;a href="https://developer.haltian.io/haltian-iot/apis/measurement-types/">Measurement Types reference&lt;/a>.&lt;/p></description></item></channel></rss>

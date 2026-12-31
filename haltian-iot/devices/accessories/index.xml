@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Accessories on Haltian Developer Documentation</title><link>https://developer.haltian.io/haltian-iot/devices/accessories/</link><description>Recent content in Accessories on Haltian Developer Documentation</description><generator>Hugo</generator><language>en-us</language><atom:link href="https://developer.haltian.io/haltian-iot/devices/accessories/index.xml" rel="self" type="application/rss+xml"/><item><title>Domes</title><link>https://developer.haltian.io/haltian-iot/devices/accessories/domes/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://developer.haltian.io/haltian-iot/devices/accessories/domes/</guid><description>&lt;p>Domes adjust the detection area of Thingsee PRESENCE for specific use cases. Both dome types have separate, visually similar versions for &lt;strong>Thingsee PRESENCE&lt;/strong> and &lt;strong>Thingsee PRESENCE LONGLIFE&lt;/strong>. Choose the version designed for your device.&lt;/p>
+&lt;h2 id="visitor-counter-dome">Visitor Counter Dome&lt;/h2>
+&lt;div class="accessory-card d-flex flex-column flex-sm-row align-items-sm-start gap-3 border rounded p-3 mb-4">
+ 
+ &lt;div class="accessory-card__image">
+ &lt;img src="https://developer.haltian.io/assets/images/haltian-iot/devices/345-300-max.png" alt="Visitor Counter Dome">
+ &lt;/div>
+ 
+ &lt;div class="accessory-card__content">
+ &lt;p>The Visitor Counter Dome narrows the detection area for visitor counting, such as at a doorway.&lt;/p>
+&lt;p>For placement and installation guidance, see &lt;a href="../../sensors/thingsee-presence/installation/#using-visitor-counter-dome">Thingsee PRESENCE: Using Visitor Counter Dome&lt;/a>.&lt;/p></description></item><item><title>Opening and Activation Tools</title><link>https://developer.haltian.io/haltian-iot/devices/accessories/tools/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://developer.haltian.io/haltian-iot/devices/accessories/tools/</guid><description>&lt;h2 id="opening-key">Opening Key&lt;/h2>
+&lt;div class="accessory-card d-flex flex-column flex-sm-row align-items-sm-start gap-3 border rounded p-3 mb-4">
+ 
+ &lt;div class="accessory-card__image">
+ &lt;img src="https://developer.haltian.io/assets/images/haltian-iot/devices/ENV_openingkey_1.png" alt="Thingsee opening key">
+ &lt;/div>
+ 
+ &lt;div class="accessory-card__content">
+ &lt;p>Use the opening key to open compatible sensors for maintenance, such as battery replacement. The opening method depends on the device.&lt;/p>
+&lt;p>For examples, see the battery replacement instructions for &lt;a href="../../sensors/thingsee-environment/installation/#battery-replacement">Thingsee ENVIRONMENT&lt;/a> and &lt;a href="../../sensors/thingsee-presence-longlife/installation/#replacing-the-batteries">Thingsee PRESENCE LONGLIFE&lt;/a>. RUGGED devices do not use the opening key.&lt;/p>
+
+ &lt;/div>
+&lt;/div>
+
+&lt;h2 id="activation-tools">Activation Tools&lt;/h2>
+&lt;p>Some devices use a magnetic tool for activation. Follow the instructions for your device and use the appropriate tool.&lt;/p></description></item><item><title>Mounting and Spare Parts</title><link>https://developer.haltian.io/haltian-iot/devices/accessories/mounting-and-spare-parts/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://developer.haltian.io/haltian-iot/devices/accessories/mounting-and-spare-parts/</guid><description>&lt;h2 id="magnet-holder">Magnet Holder&lt;/h2>
+&lt;div class="accessory-card d-flex flex-column flex-sm-row align-items-sm-start gap-3 border rounded p-3 mb-4">
+ 
+ &lt;div class="accessory-card__image">
+ &lt;img class="accessory-card__image--small" src="https://developer.haltian.io/assets/images/haltian-iot/devices/accessories/magnet-holder.png" alt="Magnet holder">
+ &lt;/div>
+ 
+ &lt;div class="accessory-card__content">
+ &lt;p>The magnet holder works with a compatible sensor&amp;rsquo;s magnetic switch to monitor doors or windows. The sensor detects the magnet as the door or window opens and closes.&lt;/p>
+&lt;p>The magnet holder is available for Thingsee ENVIRONMENT, ENVIRONMENT LONGLIFE, and ENVIRONMENT RUGGED. For an installation example, see &lt;a href="../../sensors/thingsee-environment/installation/#door-and-window-monitoring">Thingsee ENVIRONMENT: Door and Window Monitoring&lt;/a>.&lt;/p>
+
+ &lt;/div>
+&lt;/div>
+
+&lt;h2 id="adhesive-tapes">Adhesive Tapes&lt;/h2>
+&lt;div class="accessory-card d-flex flex-column flex-sm-row align-items-sm-start gap-3 border rounded p-3 mb-4">
+ 
+ &lt;div class="accessory-card__content">
+ &lt;p>Device-specific adhesive tapes are available for mounting sensors and can be ordered separately. Choose the tape for your device and follow its installation guide.&lt;/p></description></item></channel></rss>
